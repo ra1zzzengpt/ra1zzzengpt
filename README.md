@@ -31,13 +31,6 @@ Encrypted desktop vault with an experimental self-hosted synchronization server.
 
 `C++23` · `Qt 6` · `libsodium` · `TLS` · `PostgreSQL`
 
-## GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ra1zzzengpt&show_icons=true&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=d0d0d0&icon_color=ffffff&ring_color=ffffff&include_all_commits=true&count_private=false" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ra1zzzengpt&layout=compact&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=d0d0d0" alt="Top languages" />
-</p>
-
 ## Activity
 
 <p align="center">
